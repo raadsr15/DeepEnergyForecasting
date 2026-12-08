@@ -1,0 +1,8 @@
+# data (download it from Kaggle, see data/README.md)
+data/*.csv
+# notebook run outputs (copy the figures and tables you want into figures/ and results/)
+outputs/
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
